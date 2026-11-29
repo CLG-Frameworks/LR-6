@@ -1,0 +1,77 @@
+/* =========================
+   Змінні
+   ========================= */
+:root {
+    --clr-accent: #bb5a2b;
+    --clr-accent-light: #f6e3d9;
+    --clr-navy: #102a42;
+    --clr-title: #324d67;
+    --clr-grey-1: #617d98;
+    --clr-grey-2: #bcccdc;
+    --clr-bg: #f1f5f8;
+    --clr-white: #fff;
+    --ff-primary: "Roboto", "Segoe UI", sans-serif;
+    --ff-secondary: "Open Sans", "Segoe UI", sans-serif;
+    --transition: all 0.3s linear;
+    --spacing: 0.1rem;
+    --radius: 0.25rem;
+    --dark-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* =========================
+   Базові стилі
+   ========================= */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--ff-secondary);
+    background: var(--clr-bg);
+    color: var(--clr-navy);
+    line-height: 1.5;
+    font-size: 0.875rem;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+h2,
+h4 {
+    font-family: var(--ff-primary);
+    letter-spacing: var(--spacing);
+    text-transform: capitalize;
+    line-height: 1.25;
+    margin-bottom: 0.75rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h4 {
+    font-size: 0.875rem;
+}
+
+p {
+    margin-bottom: 1.25rem;
+    color: var(--clr-grey-1);
+}
+
+@media screen and (min-width: 800px) {
+    h2 {
+        font-size: 2.5rem;
+    }
+    h4 {
+        font-size: 1rem;
+    }
+    body {
+        font-size: 1rem;
+    }
+}
